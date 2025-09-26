@@ -11,6 +11,8 @@ $(document).ready(function() {
 			infinite: true,
 			autoplay: true,
 			autoplaySpeed: 5000,
+			pagination: true,
+			effect: 'fade'
     }
 
 		// Initialize all div with carousel class
